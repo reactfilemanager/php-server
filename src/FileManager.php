@@ -1,4 +1,10 @@
 <?php
+/**
+ * @package    JMedia php-server
+ * @author     ThemeXpert https://www.themexpert.com
+ * @copyright  Copyright (C) 2019 - 2026 ThemeXpert. All rights reserved.
+ * @license    MIT License (MIT); see LICENSE
+ */
 
 namespace ThemeXpert\FileManager;
 
