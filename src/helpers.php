@@ -1,4 +1,10 @@
 <?php
+/**
+ * @package    JMedia php-server
+ * @author     ThemeXpert https://www.themexpert.com
+ * @copyright  Copyright (C) 2019 - 2026 ThemeXpert. All rights reserved.
+ * @license    MIT License (MIT); see LICENSE
+ */
 
 use ThemeXpert\FileManager\FileManager;
 use Symfony\Component\Cache\Adapter\FilesystemAdapter;
